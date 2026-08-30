@@ -2,4 +2,5 @@
 Real time cam hack + exit location hack
 git clone https://github.com/techchipnet/CamPhish
 cd CamPhish
+killall cloudflared
 bash camphish.sh
