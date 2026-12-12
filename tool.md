@@ -1,6 +1,7 @@
 # pc uptime cheak
 ```systeminfo | find "System Boot Time:"```
 
+# TOOL
 # 1 
 Real time cam hack + exit location hack
 
