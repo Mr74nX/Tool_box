@@ -3,9 +3,13 @@ pc uptime cheak -> systeminfo | find "System Boot Time:"
 # 1 
 Real time cam hack + exit location hack
 git clone https://github.com/techchipnet/CamPhish
+
 cd CamPhish
+
 killall cloudflared
+
 chmod +x camphish.sh
+
 bash camphish.sh
 
 # 2
