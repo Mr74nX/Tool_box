@@ -14,8 +14,8 @@
 
   
 ```
-Command                   Description
-    -------                   -----------
+      Command                   Description
+      -------                   -----------
     activity_start            Start an Android activity from a Uri string
     check_root                Check if device is rooted
     dump_calllog              Get call log
